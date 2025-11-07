@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+gspread
+oauth2client
+plotly
+prophet
+scikit-learn
+pyyaml
+python-dotenv
+requests
+tqdm
+openai

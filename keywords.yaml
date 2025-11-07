@@ -1,0 +1,19 @@
+Groceries:
+  - grocery
+  - supermarket
+  - big bazaar
+  - store
+Rent:
+  - rent
+  - landlord
+Subscriptions:
+  - netflix
+  - spotify
+  - subscription
+Salary:
+  - salary
+  - paycheck
+Utilities:
+  - electricity
+  - bill
+  - water
